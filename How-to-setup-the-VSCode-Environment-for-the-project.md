@@ -1,1 +1,1 @@
-# How to setup the vscode environment for the project.
+# Setup pipenv development environment for the project
