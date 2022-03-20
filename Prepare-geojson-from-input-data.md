@@ -17,3 +17,5 @@ Note that this code actually contains the data we need.
 var OnlyFields = /* color: #0b18ff */ee.Geometry(
 ```
 and `)` from the bottom of file.
+
+- In the end make sure to delete all trailing commas from the geojson file so that the python `geojson` module does not produce any errors.
