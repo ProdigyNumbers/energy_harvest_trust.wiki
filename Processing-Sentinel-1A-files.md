@@ -54,3 +54,4 @@ is the same as the image name for field:
       "evenOdd": true
     },
 ```
+To overcome this issue we enumerate through the geojson of polygons and create a subdirectory with name `Polygon_<index>` so that the images for each field are downloaded separately. After batch processing script has ran successfully observe the a list of directories are created in `data/output/only_fields/Polygon_0`, ...., `data/output/only_fields/Polygon_188` and each directory will have 31 images since we consider one whole year interval.
