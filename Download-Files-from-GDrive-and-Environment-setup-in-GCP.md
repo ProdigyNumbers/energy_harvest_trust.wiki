@@ -31,7 +31,8 @@ A separate `config.json` file was created in each of the subdirectories in `data
 In this I believe that both `VH` and `HV` bands are potentially the bands which give us the right signal. 
 
 5. The setup is now complete to run the code for [batch_retrieve_images.py](https://github.com/ProdigyNumbers/energy_harvest_trust/blob/main/apps/batch_retrieve_images.py), the usage is the following:
-```python apps/batch_retrieve_images.py --input_data_dir ./data/input/gdrive/2_Apr_2022/Paddy_Fields/2_Apr_2022_Paddy_Fields.geojson --config ./data/input/gdrive/2_Apr_2022/Paddy_Fields/config.json
+```
+python apps/batch_retrieve_images.py --input_data_dir ./data/input/gdrive/2_Apr_2022/Paddy_Fields/2_Apr_2022_Paddy_Fields.geojson --config ./data/input/gdrive/2_Apr_2022/Paddy_Fields/config.json
 
 ```
 The script at the moment works well on the local development machine but not the GCP virtual machine. The environment needs to be fixed on the GCP machine for the download to complete.
