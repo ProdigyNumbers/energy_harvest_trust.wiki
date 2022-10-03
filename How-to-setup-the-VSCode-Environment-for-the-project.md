@@ -1,4 +1,15 @@
-# Setup poetry development environment for the project
+## Setup pyenv (for installing different versions of Python)
+- Follow the instructions here to install pyenv for MacOS from [here](https://github.com/pyenv/pyenv)
+- [How pyenv works](https://github.com/pyenv/pyenv#how-it-works) : Gives an understanding of why to use pyenv.
+
+## Setup poetry development environment for the project
 
 - Follow this instructions to install poetry from [here](https://python-poetry.org/docs/)
 - Check the version of poetry installed by using `poetry --version`. Verify that it is 1.2
+
+## Virtual Environment setup
+- Install the latest version of python using pyenv : 
+`pyenv install 3.10.2`
+
+- Set the local version of this repository (energy harvest trust code) using pyenv (to use python 3.10.2):
+`pyenv local 3.10.2`
