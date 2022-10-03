@@ -13,3 +13,9 @@
 
 - Set the local version of this repository (energy harvest trust code) using pyenv (to use python 3.10.2):
 `pyenv local 3.10.2`
+- Check the version is correct:
+```
+ $ pyenv versions
+  system
+* 3.10.2 (set by /home/sghosh/dev/dssg/code/energy_harvest_trust/.python-version)
+```
