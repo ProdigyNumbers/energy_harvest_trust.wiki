@@ -20,3 +20,9 @@
 * 3.10.2 (set by /home/sghosh/dev/dssg/code/energy_harvest_trust/.python-version)
 ```
 Note the start next to `3.10.2` denotes the right path.
+- Then to setup the poetry virtual environment for the project do:
+```
+poetry shell
+```
+If everything goes well you should see:
+![image](https://user-images.githubusercontent.com/3961761/193554512-554ac2d3-34b3-40d8-8fd8-b37cfd065939.png)
