@@ -26,3 +26,7 @@ poetry shell
 ```
 If everything goes well you should see:
 ![image](https://user-images.githubusercontent.com/3961761/193554512-554ac2d3-34b3-40d8-8fd8-b37cfd065939.png)
+
+- Check the gdal version installed :
+  - `gdal-config --version` : If it is not `3.4.1` do the following:
+    - On MacOS: `brew install gdal@3.4.1`
