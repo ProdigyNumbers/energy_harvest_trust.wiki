@@ -30,3 +30,6 @@ If everything goes well you should see:
 - Check the gdal version installed :
   - `gdal-config --version` : If it is not `3.4.1` do the following:
     - On MacOS: `brew install gdal@3.4.1`
+- To install the virtual environment now just do : `poetry install`
+
+- To learn more about managing environments with poetry and pyenv : [Managing Environments](https://python-poetry.org/docs/managing-environments/)
