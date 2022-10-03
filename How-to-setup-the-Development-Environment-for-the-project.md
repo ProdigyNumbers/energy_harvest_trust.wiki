@@ -33,3 +33,6 @@ If everything goes well you should see:
 - To install the virtual environment now just do : `poetry install`
 
 - To learn more about managing environments with poetry and pyenv : [Managing Environments](https://python-poetry.org/docs/managing-environments/)
+
+## Working with Git
+- How to work with Git: [Github Flow](https://docs.github.com/en/get-started/quickstart/github-flow)
