@@ -19,3 +19,4 @@
   system
 * 3.10.2 (set by /home/sghosh/dev/dssg/code/energy_harvest_trust/.python-version)
 ```
+Note the start next to `3.10.2` denotes the right path.
